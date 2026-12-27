@@ -1,0 +1,40 @@
+# Segmented Progression Run (55 min: 10m @ 162 -> 35m @ 168 -> 10m @ 172 spm)
+name = "Progression 55m (162 -> 168 -> 172 spm)"
+output = "out/progression-55m.mp3"
+mode = "continuous"
+crossfade_bars = 4
+segment_fade_sec = 4.0
+lufs = -14.0
+bitrate = 256
+min_artist_gap = 2
+max_stretch = 6.0
+approved_only = false
+
+[percussion]
+preset = "metronome"
+pattern = "auto"
+level_db = -16.0
+adaptive_rms = true
+downbeat_accent = true
+alternating = true
+continuous = true
+duck_db = 1.0
+
+[[segments]]
+name = "Warm-up"
+duration = "10m"
+spm = 162.0
+curve = "chill"
+perc = "clave"
+
+[[segments]]
+name = "Main Aerobic"
+duration = "35m"
+spm = 168.0
+curve = "build"
+
+[[segments]]
+name = "Fast Finish"
+duration = "10m"
+spm = 172.0
+curve = "hype"

@@ -1,0 +1,26 @@
+# Steady Aerobic Run (60 min @ 168 spm)
+name = "Steady Aerobic 60m (168 spm)"
+output = "out/steady-60m-168spm.mp3"
+mode = "continuous"
+crossfade_bars = 4
+lufs = -14.0
+bitrate = 256
+min_artist_gap = 2
+max_stretch = 6.0
+approved_only = false
+
+[percussion]
+preset = "metronome"
+pattern = "auto"
+level_db = -16.5
+adaptive_rms = true
+downbeat_accent = true
+alternating = true
+continuous = true
+duck_db = 0.8
+
+[[segments]]
+name = "Steady 168"
+duration = "60m"
+spm = 168.0
+curve = "peak"

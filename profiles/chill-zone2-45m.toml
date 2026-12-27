@@ -1,0 +1,28 @@
+# Zone-2 Chill Running Mix (45 min @ 168 spm)
+# Prioritizes relaxed / lower-HR tracks with a wood clave metronome across the run.
+name = "Zone-2 Chill 45m (168 spm)"
+output = "out/zone2-chill-45m-168spm.mp3"
+mode = "continuous"
+crossfade_bars = 4
+lufs = -14.0
+bitrate = 256
+min_artist_gap = 2
+max_stretch = 6.0
+approved_only = false
+
+[percussion]
+preset = "clave"
+pattern = "auto"
+level_db = -16.0
+adaptive_rms = true
+downbeat_accent = true
+alternating = true
+continuous = true
+duck_db = 1.0
+
+[[segments]]
+name = "Zone-2 Chill Cruise"
+duration = "45m"
+spm = 168.0
+curve = "chill"
+chill_min = 45.0
